@@ -7,5 +7,6 @@ __v0_jsx-dev-runtime.ts
 node_modules/
 .next/
 .env*.local
-.DS_Store.pnpm-store/
+.DS_Store
+.pnpm-store/
 node_modules/
