@@ -4,9 +4,6 @@ settings:
   autoInstallPeers: true
   excludeLinksFromLockfile: false
 
-overrides:
-  html2canvas: npm:html2canvas-pro@^1.6.7
-
 importers:
 
   .:
@@ -2992,7 +2989,6 @@ snapshots:
       canvg: 3.0.11
       core-js: 3.48.0
       dompurify: 3.3.1
-      html2canvas: html2canvas-pro@1.6.7
 
   lightningcss-android-arm64@1.30.2:
     optional: true
